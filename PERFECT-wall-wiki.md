@@ -1,4 +1,3 @@
-# PERFECT wall wiki
 
 # 🇺🇸  Welcome 
 
